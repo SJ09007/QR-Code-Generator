@@ -1,4 +1,4 @@
-# QR Code Generator 
+# QR Code Generator : 
 
 A simple web app to generate QR codes from text input using an external API.
 
